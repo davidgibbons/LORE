@@ -11,7 +11,7 @@ name: Image
 on:
   push:
     tags: ["v*"]
-    branches: [main]
+    branches: [main, pureroot]
   workflow_dispatch:
 
 concurrency:
@@ -22,7 +22,7 @@ concurrency:
 permissions: {}
 
 env:
-  IMAGE: ghcr.io/jatin-roopchandani/lore
+  IMAGE: ghcr.io/davidgibbons/lore
 
 jobs:
   publish:
